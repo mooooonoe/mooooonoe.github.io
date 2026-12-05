@@ -1,17 +1,7 @@
----
-layout: default
----
-<header class="intro">
-  <p class="eyebrow">PERSONAL BLOG</p>
-  <h1>안녕하세요, <br><span>mooooonoe</span>입니다.</h1>
-  <p class="lead">생각과 배움을 차곡차곡 기록합니다.</p>
-  <a class="text-link" href="{{ '/about/' | relative_url }}">이 공간에 대해</a>
-</header>
-<section class="posts" aria-labelledby="posts-heading">
-  <div class="section-heading"><div><p class="eyebrow">THE JOURNAL</p><h2 id="posts-heading">최근 글</h2></div><span class="count">{{ site.posts.size }}개의 글</span></div>
-  {% for post in site.posts %}
-  <a class="post-row" href="{{ post.url | relative_url }}"><div><h3>{{ post.title | escape }}</h3>{% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}</div><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time></a>
-  {% else %}
-  <p class="empty">아직 작성된 글이 없습니다. 첫 번째 이야기를 기다리고 있어요.</p>
-  {% endfor %}
-</section>
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>mooooonoe</title><meta name="description" content="생각과 배움을 기록하는 공간"><link rel="stylesheet" href="/style.css"></head>
+<body><div class="wrap"><nav class="nav"><a class="logo" href="/">mooooonoe</a><div class="menu"><a href="/" aria-current="page">Home</a><a href="/blog/">Blog</a></div></nav>
+<header class="profile"><div><h1>mooooonoe</h1><p class="role">생각과 배움을 기록하는 공간</p><div class="links"><a href="https://github.com/mooooonoe">GitHub</a><a href="/blog/">Blog</a></div></div></header>
+<section><h2>About</h2><p>안녕하세요. 관심 있는 것들을 하나씩 정리하며 이 공간을 채워나가려고 합니다.</p></section>
+<section><h2>Recent writing</h2><p>레이더와 신호 처리에 대한 이야기를 기록하고 있습니다.</p><a href="/blog/">글 목록 보기</a></section>
+<footer>mooooonoe · 기록을 이어갑니다.</footer></div></body></html>

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "2026-12-05-stretch-processing",
+    "date": "2026-12-05",
+    "tag": "레이더",
+    "title": "Stretch processing 입문: chirp의 지연을 주파수로 바꾸기"
+  },
+  {
+    "slug": "2026-12-05-fft-basics",
+    "date": "2026-12-05",
+    "tag": "신호처리",
+    "title": "FFT 기초: 샘플링부터 주파수 축까지"
+  },
+  {
+    "slug": "2026-12-05-fm-doppler",
+    "date": "2026-12-05",
+    "tag": "레이더",
+    "title": "FM 레이더 수신 신호에서 delay와 Doppler 추정하기"
+  },
+  {
+    "slug": "2026-12-05-matlab-spectrogram",
+    "date": "2026-12-05",
+    "tag": "신호처리",
+    "title": "MATLAB 스펙트로그램: 함수 사용부터 STFT 직접 구현까지"
+  }
+]
