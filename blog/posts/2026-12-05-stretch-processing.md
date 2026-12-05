@@ -199,14 +199,14 @@ xlim([-150 -50]); xlabel('Beat frequency (kHz)');
 ylabel('Normalized magnitude');
 ```
 
-出力は beat が −100 kHz、距離が 150 mになる。`fD`を 40 kHzに変えると beat は −60 kHzとなり、Dopplerを無視した距離は 90 mと表示される。$f_D$を含む真の関係式で見ると、この値は距離推定の誤差だ。
+출력되는 beat frequency는 −100 kHz, 정지 표적을 가정한 거리는 150 m다. `fD`를 40 kHz로 바꾸면 beat는 −60 kHz가 되고, Doppler를 무시한 거리 추정값은 90 m가 된다. 실제 거리는 여전히 150 m이므로 Doppler를 무시해 60 m의 오차가 생긴다.
 
-**このコードは数学的なデジタルシミュレーション**だ。元の広帯域 chirpを物理的な ADC が 1 MHzでそのまま正しく取得できる、という意味ではない。ここでは連続時間モデルをサンプル時刻で直接評価して積を作っている。アナログ dechirp後の beatをサンプリングする構成とは区別しよう。
+**이 코드는 수학적인 디지털 시뮬레이션**이다. 광대역 chirp를 실제 ADC가 1 MHz로 직접 정확히 샘플링할 수 있다는 뜻이 아니다. 연속시간 모델을 샘플 시각에서 각각 계산한 뒤 곱을 구한 것이다. 아날로그 dechirp 후에 beat를 샘플링하는 실제 수신 구조와 구분해야 한다.
 
-## 参考資料
+## 참고 자료
 
-- [MathWorks, Stretch Processing](https://www.mathworks.com/help/phased/ug/stretch-processing.html) — 基準距離と stretch processing の考え方
-- [MathWorks, Range Estimation Using Stretch Processing](https://www.mathworks.com/help/phased/ug/range-estimation-using-stretch-processing.html) — パルス LFMでの距離推定例
-- [MathWorks, Range-Doppler Response](https://www.mathworks.com/help/phased/ug/range-doppler-response.html) — fast-timeとslow-timeの処理
-- [図とGIFの生成コード](posts/2026-12-05-stretch-processing/plot.py) — このページの合成データ
-- [FMレーダーでのdelayとDoppler推定](post.html?p=2026-12-05-fm-doppler) — 元の記事
+- [MathWorks, Stretch Processing](https://www.mathworks.com/help/phased/ug/stretch-processing.html) — 기준 거리와 stretch processing의 원리
+- [MathWorks, Range Estimation Using Stretch Processing](https://www.mathworks.com/help/phased/ug/range-estimation-using-stretch-processing.html) — pulse LFM을 이용한 거리 추정 예제
+- [MathWorks, Range-Doppler Response](https://www.mathworks.com/help/phased/ug/range-doppler-response.html) — fast-time과 slow-time 처리
+- [그림과 GIF 생성 코드](posts/2026-12-05-stretch-processing/plot.py) — 이 글의 합성 데이터
+- [FM 레이더의 delay와 Doppler 추정](post.html?p=2026-12-05-fm-doppler) — 관련 글

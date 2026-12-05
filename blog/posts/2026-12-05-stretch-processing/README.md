@@ -1,3 +1,3 @@
-# 図の再生成
+# 그림 재생성
 
-`python plot.py`で4枚のPNGとGIFを生成する。すべて合成データ。Python 3、NumPy、Matplotlib、Pillowが必要。作成環境はPython 3.12.7、NumPy 1.26.4、Matplotlib 3.9.2、Pillow 10.4.0。本文のMATLAB例には別途toolboxは不要。
+`python plot.py`로 PNG 네 개와 GIF를 생성한다. 모두 합성 데이터다. Python 3, NumPy, Matplotlib, Pillow가 필요하다. 작성 환경은 Python 3.12.7, NumPy 1.26.4, Matplotlib 3.9.2, Pillow 10.4.0이다. 본문의 MATLAB 예제에는 별도의 toolbox가 필요하지 않다.
