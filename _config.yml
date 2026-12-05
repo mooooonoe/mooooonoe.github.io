@@ -1,0 +1,9 @@
+title: mooooonoe
+description: 생각과 배움을 기록하는 공간
+url: "https://mooooonoe.github.io"
+baseurl: ""
+lang: ko
+timezone: Asia/Seoul
+permalink: /posts/:year/:month/:day/:title/
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

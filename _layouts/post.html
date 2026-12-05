@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article class="post">
+  <a class="back" href="{{ '/' | relative_url }}">전체 글</a>
+  <header class="post-header"><p class="eyebrow">{{ page.date | date: '%Y.%m.%d' }}</p><h1>{{ page.title | escape }}</h1>{% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}</header>
+  <div class="prose">{{ content }}</div>
+</article>
